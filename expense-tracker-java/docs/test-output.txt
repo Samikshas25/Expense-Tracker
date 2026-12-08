@@ -1,0 +1,36 @@
+ok   add Lunch -> 201
+ok   All total
+ok   Food total
+ok   delete Lunch -> 200
+ok   Food total after delete
+ok   All total after delete
+ok   amount -10 -> 400
+ok   amount -10 has error
+ok   total unchanged after rejected add
+ok   total after restart
+ok   reject [, "10", Food, 2026-12-08]
+ok   reject [   , "10", Food, 2026-12-08]
+ok   reject [x, "0", Food, 2026-12-08]
+ok   reject [x, "-10", Food, 2026-12-08]
+ok   reject [x, -10, Food, 2026-12-08]
+ok   reject [x, "abc", Food, 2026-12-08]
+ok   reject [x, "10.123", Food, 2026-12-08]
+ok   reject [x, 10.123, Food, 2026-12-08]
+ok   reject [x, "", Food, 2026-12-08]
+ok   reject [x, null, Food, 2026-12-08]
+ok   reject [x, "NaN", Food, 2026-12-08]
+ok   reject [x, "99999999", Food, 2026-12-08]
+ok   reject [x, "10", Rent, 2026-12-08]
+ok   reject [x, "10", Food, ]
+ok   reject [x, "10", Food, 2026-02-30]
+ok   reject [x, "10", Food, 08-12-2026]
+ok   malformed JSON -> 400
+ok   bad filter -> 400
+ok   nothing stored by invalid input
+ok   number literal accepted
+ok   ids unique
+ok   decimal total exact
+ok   delete unknown id -> 404
+ok   GET / serves page
+
+ALL PASSED

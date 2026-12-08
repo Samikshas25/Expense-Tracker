@@ -1,0 +1,18 @@
+== add three
+{"id":1,"title":"Lunch","amount":"100.00","category":"Food","date":"2026-12-08"}
+{"id":2,"title":"Bus","amount":"50.00","category":"Travel","date":"2026-12-08"}
+{"id":3,"title":"Dinner","amount":"150.00","category":"Food","date":"2026-12-08"}
+== All total: 300.00
+== Food total: 250.00
+== delete Lunch (id 1)
+{"deleted":1}
+== Food total: 150.00
+== All total: 200.00
+== amount -10
+{"error":"Amount must be a positive number with at most 2 decimal places (max 10000000)."}
+== All total after rejected add: 200.00
+== restarted server
+All total after restart: 200.00
+GET / -> 200
+== expenses.json on disk
+{"nextId":4,"expenses":[{"id":2,"title":"Bus","amount":"50.00","category":"Travel","date":"2026-12-08"},{"id":3,"title":"Dinner","amount":"150.00","category":"Food","date":"2026-12-08"}]}
